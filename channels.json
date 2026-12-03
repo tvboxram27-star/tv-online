@@ -44,7 +44,7 @@
             "title": "C5N",
             "logo": "https://raw.githubusercontent.com/tvboxram27-star/tv-online/refs/heads/main/logos/C5N_resultado.webp",
             "sourceType": "resolved",
-            "url": "https://www.youtube.com/watch?v=j6oh4Kqz3UM",
+            "url": "https://www.youtube.com/watch?v=rZtTUCxpPuI",
             "enabled": true
         },
         {
@@ -71,7 +71,7 @@
             "title": "Canal 26",
             "logo": "https://raw.githubusercontent.com/tvboxram27-star/tv-online/refs/heads/main/logos/Canal%2026_resultado.webp",
             "sourceType": "hls",
-            "url": "https://www.youtube.com/live/dLekkWwTB7M",
+            "url": "https://www.youtube.com/watch?v=dLekkWwTB7M",
             "enabled": true
         },
         {
@@ -107,16 +107,16 @@
             "title": "El Nueve",
             "logo": "https://raw.githubusercontent.com/tvboxram27-star/tv-online/refs/heads/main/logos/El%20Nueve_resultado.webp",
             "sourceType": "resolved",
-            "url": "https://www.youtube.com/watch?v=e4VpCP8KWLY",
+            "url": "https://www.youtube.com/watch?v=yGLVhAklLyM",
             "enabled": true
         },
         {
-            "id": "ar_bravotv",
+            "id": "ar_NextTv",
             "categoryId": "argentina",
-            "title": "Bravo Tv",
+            "title": "Next Tv",
             "logo": "https://raw.githubusercontent.com/tvboxram27-star/tv-online/refs/heads/main/logos/Logos/Bravo%20tv_resultado.webp",
             "sourceType": "resolved",
-            "url": "https://rudo.video/live/bravo",
+            "url": "https://edge.enhdtv.com/nexthd/index.m3u8",
             "enabled": true
         },
         {
